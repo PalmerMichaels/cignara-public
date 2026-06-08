@@ -1,0 +1,24 @@
+{
+  "name": "cignara-public",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript demo for enterprise-grade customer support agent workflows.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit",
+    "demo": "tsx src/index.ts",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "keywords": [
+    "clean-room",
+    "customer-support",
+    "agent-workflow",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.11",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  }
+}
